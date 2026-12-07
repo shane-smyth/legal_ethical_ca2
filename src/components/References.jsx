@@ -16,6 +16,14 @@ function References() {
           <li>Sunner, L. (2019). <i>A guide to intellectual property and copyright</i> [online]. Available from: <i>https://www.rte.ie/brainstorm/2019/1126/1095252-the-brainstorm-guide-to-intellectual-property-and-copyright/</i> [accessed 3 December 2026].</li>
           <li>United States District Court Northern District of California. (2025). <i>ANDREA BARTZ, CHARLES GRAEBER, and KIRK WALLACE JOHNSON v. ANTHROPIC PBC</i> [online]. Available from: <i>https://www.fbm.com/content/uploads/2025/07/6-23-25-Alsup-Anthropic-Order.pdf?pubDate=20260731</i> [accessed 3 December 2026].</li>
         </ol>
+
+        <h2>Use of AI</h2>
+        <p>
+          I used Claude to help with creating the website's styling and structure. I did not use any generitive AI to write this CA or to do any research for it.
+        </p>
+        <p>
+          https://claude.ai/share/40edb1ca-6d83-4699-8591-f5c80e9c1584
+        </p>
       </div>
     </>
   )
